@@ -1,0 +1,116 @@
+# #-#-#-#-#  packages.js.pot (PACKAGE VERSION)  #-#-#-#-#
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# #-#-#-#-#  packages.metainfo.pot (PACKAGE VERSION)  #-#-#-#-#
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Cockpit manifest2po\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-23 09:57+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: lv\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
+"19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+
+#: org.cockpit_project.packages.metainfo.xml:6
+#: org.cockpit_project.packages.metainfo.xml:8
+msgid "A cockpit module for (un)installing packages."
+msgstr ""
+
+#: src/install.tsx:55
+msgid "Additional packages:"
+msgstr ""
+
+#: src/app.tsx:47
+msgid "Administrative access is required."
+msgstr ""
+
+#: src/app.tsx:43
+msgid "Authentication error"
+msgstr ""
+
+#: src/package_dialog.tsx:66
+msgid "Cancel"
+msgstr ""
+
+#: src/index.html:20
+msgid "Cockpit Packages"
+msgstr ""
+
+#: src/install.tsx:110
+msgid "Confirm installation"
+msgstr ""
+
+#: src/remove.tsx:65
+msgid "Confirm uninstallation"
+msgstr ""
+
+#: src/install.tsx:169 src/remove.tsx:110
+msgid "Details"
+msgstr ""
+
+#: src/install.tsx:164
+msgid "Found packages"
+msgstr ""
+
+#: src/app.tsx:112 src/install.tsx:184
+msgid "Install"
+msgstr ""
+
+#: src/remove.tsx:105
+msgid "Installed packages"
+msgstr ""
+
+#: src/install.tsx:111
+msgid "Installing the following package:"
+msgstr ""
+
+#: src/install.tsx:167 src/remove.tsx:108
+msgid "Name"
+msgstr ""
+
+#: src/package_dialog.tsx:59
+msgid "OK"
+msgstr ""
+
+#: src/manifest.json:0 org.cockpit_project.packages.metainfo.xml:5
+msgid "Packages"
+msgstr ""
+
+#: src/install.tsx:184
+msgid "Reinstall"
+msgstr ""
+
+#: src/install.tsx:93
+msgid "Successfully installed $0"
+msgstr ""
+
+#: src/remove.tsx:47
+msgid "Successfully uninstalled $0"
+msgstr ""
+
+#: src/app.tsx:106 src/remove.tsx:128
+msgid "Uninstall"
+msgstr ""
+
+#: src/remove.tsx:66
+msgid "Uninstalling the following package:"
+msgstr ""
+
+#: src/install.tsx:168 src/remove.tsx:109
+msgid "Version"
+msgstr ""
